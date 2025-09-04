@@ -10,3 +10,4 @@
 3) Open the *Local* URL that Vite prints (e.g., http://localhost:5173/).
 
 If you get a blank page, ensure you're opening the Vite URL (not the HTML file directly).
+"# pawsiblechronicles" 
